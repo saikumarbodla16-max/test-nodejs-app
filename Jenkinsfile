@@ -1,5 +1,5 @@
 pipeline { 
-  
+ 
    agent any
 
    stages {
@@ -16,7 +16,7 @@ pipeline {
         }
       }
 
-         stage("Deploy npm cloud application") { 
+         stage("Deploy sai application") { 
          steps { 
            sh 'echo "deploying application..."'
          }
