@@ -16,7 +16,7 @@ pipeline {
         }
       }
 
-         stage("Deploy  application") { 
+         stage("Deploy single pasange application") { 
          steps { 
            sh 'echo "deploying application..."'
          }
